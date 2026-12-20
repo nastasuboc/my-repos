@@ -1,95 +1,77 @@
-# Warships
+# ⚓ Warships
 
 A desktop implementation of the classic Battleship game, developed as a collaborative software engineering project at FAMCS.
 
 ## Overview
 
-The project implements a multiplayer Battleship game with a graphical user interface, game logic, client-server interaction, and an AI opponent.
-The project was developed collaboratively, with different team members working on the game logic, server-side functionality, AI, and user interface.
+The project is a Battleship game featuring a graphical user interface, core game logic, an AI opponent, and network multiplayer functionality.
+
+The application was developed using C++ and Qt/QML. It combines game mechanics, interactive interface elements, and client-server communication to provide both single-player and multiplayer gameplay.
 
 ## Features
 
-- Multiplayer Battleship gameplay
-- AI opponent
-- Graphical user interface
-- Client-server interaction
+- Single-player mode against an AI opponent
+- Network multiplayer functionality
+- Ship placement on the battlefield
 - Game logic and state management
+- Client-server communication
+- Player connection management
+- Interactive graphical interface
 - Screen navigation and dynamic screen loading
 - UI animations and transitions
-- Interactive game controls
-- Responsive interface elements
+- Sound effects and background music
 
 ## Technologies
 
 - C++
-- Qt / QML
-- Client-server architecture
+- Qt 6
+- Qt Quick / QML
+- CMake
+- TCP/UDP networking
 - Object-oriented programming
 
-## Contributions
+## Project Structure
 
-### [Maria Buchkova](https://github.com/MariaBuchkova)  — Frontend \& UI Integration
-
-- Developed and integrated game screens, control windows, and interactive UI elements using Qt/QML.
-- Worked with the existing screen-loading and navigation system and connected UI controls with the game logic and server-side functionality.
-- Implemented UI animations and transitions, including the battlefield loading transition and screen-dimming effects.
-- Redesigned the main menu, added missing control windows, and implemented animated pop-up elements.
-- Improved responsive layouts and adaptive sizing of interface elements.
-
-### [Mikhail Aliakseyeu](https://github.com/Mideninkin) — AI
-
-- Developed the AI opponent and its decision-making logic.
-- Implemented AI behaviour for playing against a human player.
-- Integrated the AI with the existing game logic and gameplay flow.
-- Tested and refined AI behaviour within the game.
-- Integrated the AI component into the overall application.
-
-### [Vlad Kovalenko](https://github.com/VladKoBY07) — Backend \& Core Game Architecture
-
-- Developed the core game logic and implemented the main gameplay mechanics.
-- Developed the server-side functionality and worked on peer-to-peer communication between players.
-- Implemented game-state management and synchronization between connected players.
-- Developed functionality for managing and removing ships and other game objects from the playing field.
-- Designed and developed the application's Model-View architecture and integrated the core components of the game around it.
+- `Warships_v0/backend` — core game logic and AI implementation.
+- `Warships_v0/network` — network communication and player management.
+- `Warships_v0/shared` — shared game rules and mechanics.
+- `Warships_v0/tests` — unit tests.
+- `Warships_v0/Warships_v0Content` — QML interface, images, fonts, and sounds.
+- `docs/screenshots` — project screenshots.
 
 ## Technical Highlights
 
-- Qt/QML-based UI development
-- Screen navigation and dynamic screen loading
-- Integration of UI controls with game logic
-- Client-server communication
-- AI opponent
-- UI animations and transitions
-- Responsive interface layouts
+- Modular application architecture
+- Separation of game logic and user interface
+- Network communication between players
+- AI opponent integration
+- Dynamic screen navigation
+- Interactive game controls
+- Animated interface elements
+- Reusable QML components
 
-## Screenshots
-![Main menu](docs/screenshots/main-menu.png)
-![Battlefield](docs/screenshots/battlefield.png)
-![Game interface](docs/screenshots/game-interface.png)
+## Requirements
 
-### Requirements
+- C++ compiler
+- Qt 6
+- Qt Creator
+- CMake
 
-- C++
-- Qt
-
-### Build
+## Build and Run
 
 The project is configured and built using CMake through Qt Creator.
 
 1. Clone the repository.
-2. Open the `Warships\_v0` directory in **Qt Creator**.
+2. Open the `Warships_v0` directory in Qt Creator.
 3. Open the project's `CMakeLists.txt`.
-4. Select the appropriate Qt kit and configure the project.
-5. Build the project using Qt Creator.
+4. Select a compatible Qt kit.
+5. Configure and build the project.
 6. Run the application.
 
 ## Team
 
 Collaborative project developed by FAMCS students.
 
-- [Maria Buchkova](https://github.com/MariaBuchkova)
-
-- [Mikhail Aliakseyeu](https://github.com/Mideninkin)
-
-- [Vlad Kovalenko](https://github.com/VladKoBY07)
+- **Anastasia Suboch**
+- **Alina Kudlach**
 
